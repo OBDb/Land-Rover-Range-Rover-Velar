@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
-    VELAR_ECM_BAT_V: 12.42
-  response: 7E80562F4423084
+    VELAR_ECM_BAT_V: 12.4
+  response: 7E80562F4423070
 - expected_values:
     VELAR_ECM_BAT_V: 12.54
   response: 7E80562F44230FC
