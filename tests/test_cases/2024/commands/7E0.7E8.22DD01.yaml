@@ -4,11 +4,11 @@ test_cases:
     VELAR_ODO_ECM: 13500
   response: 7E80662DD010034BC
 - expected_values:
-    VELAR_ODO_ECM: 16118
-  response: 7E80662DD01003EF6
-- expected_values:
     VELAR_ODO_ECM: 16385
   response: 7E80662DD01004001
 - expected_values:
     VELAR_ODO_ECM: 16901
   response: 7E80662DD01004205
+- expected_values:
+    VELAR_ODO_ECM: 17146
+  response: 7E80662DD010042FA
